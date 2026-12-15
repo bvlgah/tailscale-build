@@ -33,11 +33,11 @@ jobs:
           # Write to GitHub env
           echo "tailscale_version=${version}" >> "${GITHUB_ENV}"
       - name: Check out build repo
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           path: ${{ env.build_repo_path }}
       - name: Check out Tailscale Source Code
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: ${{ env.tailscale_upstream_repo }}
           ref: ${{ env.tailscale_version }}
